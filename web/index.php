@@ -1,4 +1,5 @@
 <?php include 'includes/head.php'; ?>
+
 <?php include 'includes/nav.php'; ?>
 
 <?php
@@ -10,7 +11,6 @@ $pages = [
     '31' => 'pages/menu/31.php',
     'over-mij' => 'pages/over-mij.php',
     'mijn-projecten' => 'pages/mijn-projecten.php',
-    'hobbys' => 'pages/hobbys.php',
 ];
 
 if (isset($pages[$page])) {

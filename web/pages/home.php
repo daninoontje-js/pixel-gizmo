@@ -65,13 +65,12 @@ $scores = $stmt->fetchAll(PDO::FETCH_ASSOC);
             maxlength="50"
         >
 
-        <button id="saveScoreButton">Score opslaan</button>
+        <button onclick="location.reload()" id="saveScoreButton">Score opslaan</button>
 
         <button onclick="location.reload()">Play Again</button>
     </div>
 </div>
 
-<h1>databse schema ofzo</h1>
 <div id="leaderboard">
     <h1>🏆 Leaderboard</h1>
 
