@@ -24,11 +24,13 @@ const button = document.getElementById("next");
 function showProject(i) {
     const project = projects[i];
 
-    output.innerHTML = title.textContent = project.title;
-    output.innerHTML = link.href = project.url;
-    output.innerHTML = img.src = project.img;
-    output.innerHTML = description.textContent = project.description;
+    title.textContent = project.title;
+    link.href = project.url;
+    img.src = project.img;
+    description.textContent = project.description;
 }
+
+showProject(index);
 
 button.addEventListener("click", () => {
     index++;
