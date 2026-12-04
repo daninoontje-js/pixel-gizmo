@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <title>Pixel-OS</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Het homescreen met vakjes -->
+  <div id="desktop">
+    <div id="grid"></div>
+    <p id="hint"></p>
+  </div>
+
+  <!-- Hier komen de vensters in -->
+  <div id="windows"></div>
+
+  <!-- Het dock -->
+  <div id="dock-bar">
+    <div id="dock">
+      <button class="dock-item" data-app="settings">⚙️</button>
+      <button class="dock-item" data-app="appstore">🛍️</button>
+      <button class="dock-item" id="trash-item" data-app="trash">🗑️<span id="trash-badge"></span></button>
+    </div>
+  </div>
+
+  <script src="shared/common.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>

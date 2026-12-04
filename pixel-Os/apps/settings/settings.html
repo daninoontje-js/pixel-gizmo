@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="../../shared/app.css">
+</head>
+<body>
+  <section>
+    <h2 data-i18n="language"></h2>
+    <select id="lang"></select>
+  </section>
+  <section>
+    <h2 data-i18n="wallpaper"></h2>
+    <div class="swatches" id="swatches"></div>
+    <div class="row">
+      <button class="ghost" id="upload" data-i18n="upload"></button>
+      <button class="ghost" id="reset" data-i18n="resetWallpaper"></button>
+    </div>
+    <input type="file" id="file" accept="image/*" hidden>
+  </section>
+  <script src="../../shared/common.js"></script>
+  <script src="settings.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="../../shared/app.css">
+</head>
+<body>
+  <section>
+    <h2 data-i18n="addApp"></h2>
+    <div class="row" style="margin-bottom:8px">
+      <input id="url" data-i18n-ph="urlPh" autocomplete="off">
+    </div>
+    <div class="row">
+      <input id="name" data-i18n-ph="namePh" autocomplete="off">
+      <button id="add" data-i18n="add"></button>
+    </div>
+    <div class="msg" id="msg" role="status"></div>
+  </section>
+  <section>
+    <h2 data-i18n="suggestions"></h2>
+    <div class="chips" id="chips"></div>
+  </section>
+  <script src="../../shared/common.js"></script>
+  <script src="appstore.js"></script>
+</body>
+</html>
